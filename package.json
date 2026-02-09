@@ -1,0 +1,20 @@
+{
+  "name": "veeva-clm-segment-navigation",
+  "version": "1.0.0",
+  "description": "Segment-based slide navigation UI for Veeva CLM presentations",
+  "scripts": {
+    "package": "node scripts/build-zip.js",
+    "validate": "node scripts/validate.js"
+  },
+  "keywords": [
+    "veeva",
+    "clm",
+    "crm",
+    "pharma",
+    "presentation",
+    "navigation",
+    "segment"
+  ],
+  "author": "saurabhwebdev",
+  "license": "MIT"
+}
